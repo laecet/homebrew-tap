@@ -2,25 +2,25 @@
 class Rasm < Formula
   desc "Render a fleet of Kubernetes clusters from CUE to YAML for Argo CD"
   homepage "https://github.com/laecet/rasm"
-  version "1.0.1"
+  version "1.0.2"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/laecet/rasm/releases/download/v1.0.1/rasm_darwin_arm64.tar.gz"
-      sha256 "49907f85054577762933a0e0ff80dd496ed71bc48e24d8a917744a5e50d63bb2"
+      url "https://github.com/laecet/rasm/releases/download/v1.0.2/rasm_darwin_arm64.tar.gz"
+      sha256 "43cc406384eb1f63724ae52476b5f5476ab86fc89e38e23a8dfa588da0984350"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/laecet/rasm/releases/download/v1.0.1/rasm_linux_amd64.tar.gz"
-      sha256 "cb7337d9c622c59979f3e4aea56590830b5a33b2c784207c5c525646dcf29b72"
+      url "https://github.com/laecet/rasm/releases/download/v1.0.2/rasm_linux_amd64.tar.gz"
+      sha256 "e8891b950e17303e7f6b1fe6c6861cc9771865106efc8b0f24ef539cd2d45d19"
     end
     on_arm do
-      url "https://github.com/laecet/rasm/releases/download/v1.0.1/rasm_linux_arm64.tar.gz"
-      sha256 "1ef4386e2d730a3a49085f351b4a8cc544103371eebbcb255965ab25f9bdc6bb"
+      url "https://github.com/laecet/rasm/releases/download/v1.0.2/rasm_linux_arm64.tar.gz"
+      sha256 "cb2b1c405c882d3a7fd290151afcaae98812084c547489c87dd64a9be6f0e94f"
     end
   end
 
